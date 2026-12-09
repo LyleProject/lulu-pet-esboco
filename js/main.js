@@ -139,7 +139,7 @@
   /* ---------- Aparecer ao rolar ---------- */
   var semMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if ('IntersectionObserver' in window && !semMovimento) {
-    var alvos = document.querySelectorAll('.cabecalho, .cartao, .passos li, .depo li, .beneficios li, .destaque-frase, .info li');
+    var alvos = document.querySelectorAll('.cabecalho, .cartao, .passos li, .depo li, .beneficios li, .destaque-frase, .info li, .avisos li, .ad, .ad2, .quem__foto, .formacao li, .escola__quadro, .escola__oque, .escola__cartao, .fogos__dicas li');
     var obs = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (en) {
         if (!en.isIntersecting) return;
@@ -165,7 +165,7 @@
   var lbLegenda = document.getElementById('lightbox-legenda');
 
   if (lb && typeof lb.showModal === 'function') {
-    document.querySelectorAll('.galeria__item').forEach(function (item) {
+    document.querySelectorAll('.galeria__item, .ad2__item').forEach(function (item) {
       item.addEventListener('click', function () {
         var base = item.dataset.full;
         lbWebp.srcset = base + '.webp';
@@ -179,5 +179,103 @@
     });
     lb.querySelector('.lightbox__fechar').addEventListener('click', function () { lb.close(); });
     lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+  }
+
+  /* ---------- Antes e depois (barra de arrastar) ---------- */
+  document.querySelectorAll('[data-ad]').forEach(function (ad) {
+    var barra = ad.querySelector('.ad__barra');
+    var pos = 50;
+    var arrastando = false;
+    var mexeu = false;      // a pessoa já usou a barra
+    var inicioX = 0;
+
+    function definir(v) {
+      pos = Math.max(0, Math.min(100, v));
+      var n = Math.round(pos);
+      ad.style.setProperty('--pos', pos + '%');
+      barra.setAttribute('aria-valuenow', String(n));
+      barra.setAttribute('aria-valuetext', n + '% antes, ' + (100 - n) + '% depois');
+    }
+    function pelaPosicao(e) {
+      var r = ad.getBoundingClientRect();
+      definir((e.clientX - r.left) / r.width * 100);
+    }
+
+    ad.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      arrastando = true;
+      mexeu = true;
+      inicioX = e.clientX;
+      try { ad.setPointerCapture(e.pointerId); } catch (erro) { /* sem captura, segue normal */ }
+      // No mouse a barra já vai para o clique. No toque, espera o dedo andar para o lado,
+      // assim quem só está rolando a página não mexe na barra sem querer.
+      if (e.pointerType === 'mouse') pelaPosicao(e);
+    });
+    ad.addEventListener('pointermove', function (e) {
+      if (!arrastando) return;
+      if (e.pointerType !== 'mouse' && Math.abs(e.clientX - inicioX) < 4) return;
+      pelaPosicao(e);
+    });
+    ad.addEventListener('pointerup', function (e) {
+      if (arrastando && e.pointerType !== 'mouse' && Math.abs(e.clientX - inicioX) < 4) pelaPosicao(e); // toque simples
+      arrastando = false;
+    });
+    ad.addEventListener('pointercancel', function () { arrastando = false; });
+    ad.addEventListener('dragstart', function (e) { e.preventDefault(); });
+
+    barra.addEventListener('keydown', function (e) {
+      var passo = e.shiftKey ? 10 : 2;
+      var novo = null;
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') novo = pos - passo;
+      else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') novo = pos + passo;
+      else if (e.key === 'PageDown') novo = pos - 10;
+      else if (e.key === 'PageUp') novo = pos + 10;
+      else if (e.key === 'Home') novo = 0;
+      else if (e.key === 'End') novo = 100;
+      if (novo === null) return;
+      e.preventDefault();
+      mexeu = true;
+      definir(novo);
+    });
+
+    // Na primeira vez que aparece, a barra vai e volta de leve para mostrar que dá para arrastar
+    if ('IntersectionObserver' in window && !semMovimento) {
+      var visto = new IntersectionObserver(function (entradas) {
+        if (!entradas[0].isIntersecting) return;
+        visto.disconnect();
+        var t0 = null;
+        var duracao = 1700;
+        function quadro(t) {
+          if (mexeu) return;
+          if (t0 === null) t0 = t;
+          var p = Math.min(1, (t - t0) / duracao);
+          definir(50 + 13 * Math.sin(p * Math.PI * 2));
+          if (p < 1) window.requestAnimationFrame(quadro); else definir(50);
+        }
+        setTimeout(function () { window.requestAnimationFrame(quadro); }, 500);
+      }, { threshold: 0.6 });
+      visto.observe(ad);
+    }
+  });
+
+  /* ---------- Prévia das versões (normal, Natal, Ano Novo) ---------- */
+  var pt = document.getElementById('previa-tema');
+  if (pt) {
+    var ptAbrir = pt.querySelector('.previa-tema__abrir');
+    var ptOpcoes = document.getElementById('previa-tema-opcoes');
+    var temaAtual = document.documentElement.getAttribute('data-tema') || 'normal';
+    function ptMostrar(abrir) {
+      ptOpcoes.hidden = !abrir;
+      ptAbrir.setAttribute('aria-expanded', String(abrir));
+    }
+    ptAbrir.addEventListener('click', function () { ptMostrar(ptOpcoes.hidden); });
+    ptOpcoes.querySelectorAll('button').forEach(function (b) {
+      if (b.dataset.previa === temaAtual) b.setAttribute('aria-current', 'true');
+      b.addEventListener('click', function () {
+        window.location.href = window.location.pathname + '?previa=' + b.dataset.previa;
+      });
+    });
+    document.addEventListener('click', function (e) { if (!pt.contains(e.target)) ptMostrar(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ptMostrar(false); });
   }
 })();

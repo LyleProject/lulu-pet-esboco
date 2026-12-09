@@ -1,36 +1,40 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-tema="normal">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lulu Pet | Banho de Ozônio, Banho e Tosa em Franco da Rocha</title>
-  <meta name="description" content="Banho de ozônio, banho e tosa com carinho em Franco da Rocha. Leva e traz, estúdio de fotos pós-banho e 4,9 no Google. Agende pelo WhatsApp.">
-  <!-- ESBOÇO: tirar o noindex quando o site for para o ar de verdade -->
+  <meta name="description" content="Banho de ozônio, banho e tosa com carinho em Franco da Rocha. Táxi dog (leva e traz), estúdio de fotos pós-banho e 4,9 no Google. Agende pelo WhatsApp.">
+  <!-- ESBOÇO: tirar o noindex quando o site for para o domínio definitivo -->
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#4B367D">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com; base-uri 'self'; form-action 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <!-- Open Graph (prévia do link no WhatsApp). TROCAR o endereço se o site mudar de lugar. -->
+  <!-- Open Graph (prévia do link no WhatsApp). TROCAR o endereço quando o site for para o domínio definitivo. -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Lulu Pet">
   <meta property="og:title" content="Lulu Pet | Banho de Ozônio, Banho e Tosa em Franco da Rocha">
-  <meta property="og:description" content="Banho de ozônio, banho e tosa com carinho. Leva e traz, estúdio de fotos pós-banho e 4,9 no Google. Agende pelo WhatsApp.">
+  <meta property="og:description" content="Banho de ozônio, banho e tosa com carinho. Táxi dog (leva e traz), estúdio de fotos pós-banho e 4,9 no Google. Agende pelo WhatsApp.">
   <meta property="og:url" content="https://lyleproject.github.io/lulu-pet-esboco/">
   <meta property="og:image" content="https://lyleproject.github.io/lulu-pet-esboco/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Shih tzu de pelo longo recém-tosado no salão da Lulu Pet">
+  <meta property="og:image:alt" content="Logo da Lulu Pet ao lado de um shih tzu recém-tosado">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="img/logo.jpg" type="image/jpeg">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="img/estudio-pos-banho.webp" type="image/webp" media="(max-width: 899px)" fetchpriority="high">
   <link rel="preload" as="image" href="img/hero-salao.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Escolhe a versão (normal, Natal ou Ano Novo) antes de desenhar a página -->
+  <script src="js/tema.js"></script>
 
   <script type="application/ld+json">
   {
@@ -38,8 +42,9 @@
     "@type": "LocalBusiness",
     "name": "Lulu Pet",
     "alternateName": "Lulu Pet Shop Banho e Tosa",
-    "description": "Banho de ozônio, banho e tosa em Franco da Rocha, com leva e traz e estúdio de fotos pós-banho.",
+    "description": "Banho de ozônio, banho e tosa em Franco da Rocha, com táxi dog (leva e traz) e estúdio de fotos pós-banho.",
     "image": "https://lyleproject.github.io/lulu-pet-esboco/img/og.jpg",
+    "logo": "https://lyleproject.github.io/lulu-pet-esboco/img/logo.png",
     "url": "https://lyleproject.github.io/lulu-pet-esboco/",
     "telephone": "+55 11 97053-5405",
     "address": {
@@ -84,22 +89,41 @@
     <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.030-.967-.273-.099-.471-.148-.670.150-.197.297-.767.966-.940 1.164-.173.199-.347.223-.644.075-.297-.150-1.255-.463-2.390-1.475-.883-.788-1.480-1.761-1.653-2.059-.173-.297-.018-.458.130-.606.134-.133.298-.347.446-.520.149-.174.198-.298.298-.497.099-.198.050-.371-.025-.520-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.500-.669-.510-.173-.008-.371-.010-.570-.010-.198 0-.520.074-.792.372-.272.297-1.040 1.016-1.040 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.200 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.360.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.570-.347m-5.421 7.403h-.004a9.870 9.870 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.860 9.860 0 0 1-1.510-5.260c.001-5.450 4.436-9.884 9.888-9.884 2.640 0 5.122 1.030 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.450-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.050 0C5.495 0 .160 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.480-8.413z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     <symbol id="i-women" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0"/><circle cx="17.500" cy="9" r="2.500"/><path d="M17 14.200a5 5 0 0 1 4.500 5.800"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.480 12.890L17 22l-5-3-5 3 1.520-9.110"/><path d="M12 5.300l.9 1.800 2 .3-1.450 1.400.35 2L12 9.850l-1.800.95.35-2L9.100 7.400l2-.3z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="5.600" cy="10.600" rx="1.900" ry="2.400"/><ellipse cx="9.600" cy="6.300" rx="1.900" ry="2.500"/><ellipse cx="14.400" cy="6.300" rx="1.900" ry="2.500"/><ellipse cx="18.400" cy="10.600" rx="1.900" ry="2.400"/><path d="M12 11.600c-2.700 0-5.300 2.500-5.300 5 0 1.700 1.300 2.900 3 2.900.9 0 1.500-.4 2.300-.4s1.400.4 2.300.4c1.700 0 3-1.200 3-2.900 0-2.500-2.600-5-5.300-5z"/></g></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 9.500L12 5 2 9.500l10 4.500 10-4.500z"/><path d="M6 11.500V16c3 2.700 9 2.700 12 0v-4.500M22 9.500V15"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.500A2.500 2.500 0 0 1 6.500 17H20V2H6.500A2.500 2.500 0 0 0 4 4.500z"/><path d="M4 19.500A2.500 2.500 0 0 0 6.500 22H20v-5M9 7h7M9 11h5"/></symbol>
+    <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2h4v4l2 2.500V20a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8.500L10 6z"/><path d="M8 12h8M8 17h8"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></symbol>
+    <symbol id="i-bow" viewBox="0 0 24 24"><path d="M10 12L3 7v10zM14 12l7-5v10z"/><circle cx="12" cy="12" r="2.200"/><path d="M10.700 14l-1.700 6M13.300 14l1.700 6"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.600 13.400l-7.200 7.200a2 2 0 0 1-2.800 0L2 12V2h10l8.600 8.600a2 2 0 0 1 0 2.800z"/><circle cx="7" cy="7" r="1.500"/></symbol>
   </svg>
 
   <!-- 1. TOPO FIXO -->
   <header class="topo" id="topo">
     <div class="container topo__in">
       <a class="marca" href="#inicio" aria-label="Lulu Pet, voltar ao início">
-        <!-- TROCAR pelo logo original da cliente -->
-        <img src="img/logo.jpg" alt="" width="150" height="150">
-        <span class="marca__nome">Lulu Pet<small>Banho e Tosa</small></span>
+        <picture>
+          <source type="image/webp" srcset="img/logo.webp">
+          <img src="img/logo.png" alt="Lulu Pet" width="400" height="193">
+        </picture>
+        <!-- Gorro de Natal: só aparece na versão de Natal, por cima do logo (o arquivo do logo não é alterado) -->
+        <svg class="gorro so-natal" viewBox="0 0 48 40" aria-hidden="true" focusable="false">
+          <path d="M6 30C8 14 20 4 34 6c6 1 9 6 10 12l-6 2c-2-5-5-7-9-6-6 2-10 8-11 16z" fill="#C62828"/>
+          <rect x="3" y="28" width="26" height="9" rx="4.500" fill="#FFFFFF"/>
+          <circle cx="42" cy="21" r="5" fill="#FFFFFF"/>
+        </svg>
       </a>
       <nav class="menu" id="menu" aria-label="Menu principal">
         <a href="#ozonio">Banho de Ozônio</a>
         <a href="#servicos">Serviços</a>
-        <a href="#como-funciona">Como funciona</a>
+        <a href="#antes-e-depois">Antes e depois</a>
+        <a href="#quem-somos">Quem somos</a>
         <a href="#estudio">Estúdio</a>
         <a href="#depoimentos">Depoimentos</a>
+        <a href="#escolinha">Escolinha</a>
         <a href="#contato">Contato</a>
       </nav>
       <a class="btn btn--amarelo btn--topo" href="#agendar">Agendar</a>
@@ -111,12 +135,30 @@
 
   <main id="conteudo">
 
+    <!-- Faixas das versões de Natal e Ano Novo (só uma aparece, conforme a data) -->
+    <aside class="faixa-tema faixa-tema--natal so-natal" aria-label="Aviso de Natal">
+      <div class="container faixa-tema__in">
+        <p><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>Banho e tosa para as festas: garanta seu horário de dezembro</p>
+        <a class="faixa-tema__btn" href="#agendar">Agendar agora</a>
+      </div>
+    </aside>
+    <aside class="faixa-tema faixa-tema--ano-novo so-ano-novo" aria-label="Aviso de Ano Novo">
+      <div class="container faixa-tema__in">
+        <p><svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg>Comece 2027 com seu pet cheiroso</p>
+        <a class="faixa-tema__btn" href="#agendar">Agendar agora</a>
+      </div>
+    </aside>
+
     <!-- 2. HERO -->
     <section class="hero" id="inicio">
+      <!-- Enfeites leves das versões de fim de ano -->
+      <div class="neve so-natal" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="brilhos so-ano-novo" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
       <div class="container hero__in">
         <div class="hero__texto">
-          <p class="etiqueta"><span aria-hidden="true">✨</span> Diferencial da casa: Banho de Ozônio</p>
-          <h1>A <span class="grifo">estrela</span> aqui é seu pet<span class="estrela" aria-hidden="true">⭐</span></h1>
+          <p class="etiqueta"><svg class="ico" aria-hidden="true"><use href="#i-bubbles"/></svg>Diferencial da casa: Banho de Ozônio</p>
+          <h1>A <span class="grifo">estrela</span> aqui é seu pet <span class="estrela" aria-hidden="true">⭐</span></h1>
           <p class="hero__sub">Banho de ozônio, banho e tosa com carinho em Franco da Rocha, com leva e traz e ensaio fotográfico pós-banho.</p>
           <div class="hero__botoes">
             <a class="btn btn--amarelo btn--grande" href="#agendar">
@@ -124,10 +166,16 @@
             </a>
             <a class="btn btn--contorno btn--grande" href="#ozonio">Conhecer o banho de ozônio</a>
           </div>
-          <a class="selo" href="#depoimentos">
-            <span class="selo__estrelas" aria-hidden="true">★★★★★</span>
-            <span><strong>4,9 no Google</strong> · 48 avaliações</span>
-          </a>
+          <div class="hero__selos">
+            <a class="selo" href="#depoimentos">
+              <span class="selo__estrelas" aria-hidden="true">★★★★★</span>
+              <span><strong>4,9 no Google</strong> · 48 avaliações</span>
+            </a>
+            <p class="premio">
+              <svg class="ico" aria-hidden="true"><use href="#i-award"/></svg>
+              <span>Premiada como melhor banho e tosa e melhor táxi dog de Franco da Rocha (2021 e 2025)</span>
+            </p>
+          </div>
         </div>
         <div class="hero__foto">
           <picture>
@@ -146,12 +194,57 @@
 
     <!-- 3. FAIXA DE CONFIANÇA -->
     <section class="confianca" aria-label="Por que escolher a Lulu Pet">
-      <ul class="container confianca__lista">
-        <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><div><strong>4,9 no Google</strong><span>48 avaliações de clientes</span></div></li>
-        <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-bubbles"/></svg></span><div><strong>Banho de Ozônio</strong><span>O diferencial da casa</span></div></li>
-        <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></span><div><strong>Leva &amp; Traz</strong><span>A gente busca e leva seu pet</span></div></li>
-        <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-women"/></svg></span><div><strong>Empresa de empreendedoras</strong><span>Cuidado de quem ama pets</span></div></li>
-      </ul>
+      <div class="container">
+        <p class="confianca__premio">
+          <svg class="ico" aria-hidden="true"><use href="#i-award"/></svg>
+          <span>Premiada como melhor banho e tosa e melhor táxi dog de Franco da Rocha (2021 e 2025)</span>
+        </p>
+        <ul class="confianca__lista">
+          <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span><div><strong>4,9 no Google</strong><span>48 avaliações de clientes</span></div></li>
+          <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-bubbles"/></svg></span><div><strong>Banho de Ozônio</strong><span>O diferencial da casa</span></div></li>
+          <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></span><div><strong>Táxi dog</strong><span>A gente busca e leva seu pet</span></div></li>
+          <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-women"/></svg></span><div><strong>Empresa de empreendedoras</strong><span>Cuidado de quem ama pets</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Natal: destaque do ensaio de Natal -->
+    <!-- CONFIRMAR com a cliente: o ensaio de Natal no estúdio (como funciona e se tem valor à parte) -->
+    <section class="sazonal sazonal--natal so-natal" aria-labelledby="natal-titulo">
+      <div class="container sazonal__in">
+        <div class="sazonal__foto">
+          <picture>
+            <source type="image/webp" srcset="img/estudio-estrela.webp">
+            <img src="img/estudio-estrela.jpg" width="577" height="1024" loading="lazy" decoding="async" alt="Shih tzu preto com lacinho posando no estúdio Lulu Pet Space">
+          </picture>
+        </div>
+        <div>
+          <p class="sobretitulo">Especial de Natal</p>
+          <h2 id="natal-titulo">Ensaio de Natal no Lulu Pet Space</h2>
+          <p>Depois do banho, seu pet posa no nosso estúdio para as fotos de fim de ano. Dezembro enche rápido: fale com a gente e garanta o horário do seu pet.</p>
+          <a class="btn btn--roxo" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Quero%20saber%20do%20ensaio%20de%20Natal%20no%20Lulu%20Pet%20Space." target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Quero o ensaio de Natal
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ano Novo: dicas para a noite dos fogos -->
+    <section class="sazonal sazonal--ano-novo so-ano-novo" aria-labelledby="fogos-titulo">
+      <div class="container">
+        <div class="fogos">
+          <div class="fogos__texto">
+            <p class="sobretitulo">Virada do ano</p>
+            <h2 id="fogos-titulo">Fogos de artifício: cuide do seu pet na virada</h2>
+            <p>O barulho dos fogos assusta muitos pets. Três cuidados simples ajudam a passar a noite com mais tranquilidade.</p>
+          </div>
+          <ul class="fogos__dicas">
+            <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg></span><div><h3>Pet dentro de casa</h3><p>Deixe seu pet em um cômodo fechado, longe de portões, janelas e sacadas.</p></div></li>
+            <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span><div><h3>Ambiente tranquilo</h3><p>Prepare um cantinho aconchegante, com a caminha e os brinquedos dele.</p></div></li>
+            <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg></span><div><h3>Identificação na coleira</h3><p>Coloque uma plaquinha com seu nome e telefone, caso ele se assuste e fuja.</p></div></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- 4. BANHO DE OZÔNIO -->
@@ -168,24 +261,26 @@
             <li><svg class="ico" aria-hidden="true"><use href="#i-brush"/></svg>Pelo mais macio e fácil de escovar</li>
             <li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Feito por profissional, com equipamento próprio</li>
           </ul>
+          <p class="croma"><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg><span><strong>Novidade:</strong> o banho de ozônio também pode ser feito com cromoterapia, com luzes coloridas no ambiente do banho.</span></p>
           <a class="btn btn--amarelo btn--grande" href="#agendar" data-servico="Banho de ozônio">Agendar banho de ozônio</a>
           <p class="aviso">O banho de ozônio não substitui tratamento veterinário.</p>
         </div>
 
         <div class="ozonio__lado">
-          <!-- TROCAR pela foto real do banho de ozônio (pedir à cliente) -->
-          <div class="ozonio__arte" aria-hidden="true">
-            <span class="bo bo--1">O₃</span>
-            <span class="bo bo--2"></span>
-            <span class="bo bo--3">O₃</span>
-            <span class="bo bo--4"></span>
-            <span class="bo bo--5"></span>
-            <span class="bo bo--6">O₃</span>
-            <span class="bo bo--7"></span>
-            <span class="bo bo--8"></span>
-            <span class="bo bo--9"></span>
-            <span class="ozonio__agua"></span>
-          </div>
+          <figure class="ozonio__foto">
+            <picture>
+              <source type="image/webp" srcset="img/ozonio-cromoterapia-700.webp 700w, img/ozonio-cromoterapia.webp 1200w" sizes="(min-width: 900px) 480px, 100vw">
+              <img src="img/ozonio-cromoterapia-700.jpg" srcset="img/ozonio-cromoterapia-700.jpg 700w, img/ozonio-cromoterapia.jpg 1200w" sizes="(min-width: 900px) 480px, 100vw"
+                   width="1200" height="675" loading="lazy" decoding="async"
+                   alt="Cachorrinho tomando banho de ozônio na Lulu Pet, com a luz azul da cromoterapia">
+            </picture>
+            <span class="bo bo--1" aria-hidden="true">O₃</span>
+            <span class="bo bo--2" aria-hidden="true"></span>
+            <span class="bo bo--5" aria-hidden="true"></span>
+            <span class="bo bo--6" aria-hidden="true">O₃</span>
+            <span class="bo bo--7" aria-hidden="true"></span>
+            <figcaption>Banho de ozônio com cromoterapia na Lulu Pet</figcaption>
+          </figure>
 
           <div class="faq">
             <h3 class="faq__titulo">Dúvidas comuns</h3>
@@ -210,9 +305,9 @@
     <section class="secao" id="servicos">
       <div class="container">
         <header class="cabecalho">
-          <p class="sobretitulo">Serviços</p>
-          <h2>Tudo para seu pet sair lindo e cheiroso</h2>
-          <p>Valores pelo WhatsApp: a gente responde rapidinho.</p>
+          <p class="sobretitulo">Nossos serviços</p>
+          <h2>Cuidados completos para o seu pet</h2>
+          <p>Beleza, saúde e bem-estar em um só lugar. Valores pelo WhatsApp: a gente responde rapidinho.</p>
         </header>
         <ul class="cartoes">
           <li class="cartao cartao--destaque">
@@ -220,57 +315,127 @@
             <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-bubbles"/></svg></span>
             <h3>Banho de ozônio</h3>
             <p>Limpeza profunda e pelo macio, com água ozonizada. <a href="#ozonio">Saiba como funciona</a></p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
             <a class="cartao__link" href="#agendar" data-servico="Banho de ozônio">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="cartao">
-            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg></span>
-            <h3>Banho</h3>
-            <p>Banho caprichado, com carinho do começo ao fim.</p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
-            <a class="cartao__link" href="#agendar" data-servico="Banho">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <span class="cartao__selo cartao__selo--novo">Novo</span>
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg></span>
+            <h3>Banho de ozônio com cromoterapia</h3>
+            <p>O banho de ozônio com luzes coloridas no ambiente.</p>
+            <a class="cartao__link" href="#agendar" data-servico="Banho de ozônio com cromoterapia">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="cartao">
-            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-scissors"/></svg></span>
-            <h3>Tosa na máquina e na tesoura</h3>
-            <p>O corte certo para a raça e o jeitinho do seu pet.</p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg></span>
+            <h3>Banhos terapêuticos</h3>
+            <p>Tratamento que cuida da pele e do pelo.</p>
+            <a class="cartao__link" href="#agendar" data-servico="Banho terapêutico">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="cartao">
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-brush"/></svg></span>
+            <h3>Tosa na máquina</h3>
+            <p>Praticidade e conforto para o seu pet.</p>
             <a class="cartao__link" href="#agendar" data-servico="Banho e tosa na máquina">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="cartao">
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-scissors"/></svg></span>
+            <h3>Tosa na tesoura</h3>
+            <p>Acabamento perfeito, com muito carinho.</p>
+            <a class="cartao__link" href="#agendar" data-servico="Banho e tosa na tesoura">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="cartao">
             <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg></span>
-            <h3>Estética de pelagem</h3>
-            <p>Cuidado especial para a pelagem ficar bonita e bem tratada.</p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
-            <a class="cartao__link" href="#agendar" data-servico="Estética de pelagem">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <h3>Hidratação</h3>
+            <p>Pelos mais macios, brilhantes e saudáveis.</p>
+            <a class="cartao__link" href="#agendar" data-servico="Hidratação">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="cartao">
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-bow"/></svg></span>
+            <h3>Penteados</h3>
+            <p>Seu pet ainda mais charmoso.</p>
+            <a class="cartao__link" href="#agendar" data-servico="Penteado">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="cartao">
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg></span>
+            <h3>Trimming de Spitz e Golden</h3>
+            <p>Cuidado especial para as raças.</p>
+            <a class="cartao__link" href="#agendar" data-servico="Trimming de Spitz e Golden">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </li>
+          <li class="cartao">
+            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></span>
+            <h3>Táxi dog (leva e traz)</h3>
+            <p>A gente busca e leva seu pet em casa.</p>
+            <a class="cartao__link" href="#agendar" data-leva="Sim">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="cartao">
             <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg></span>
             <h3>Planos mensais</h3>
             <p>Seu pet sempre cheiroso, com agenda garantida. Pergunte pelos planos.</p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
             <a class="cartao__link" href="#agendar" data-servico="Plano mensal">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </li>
-          <li class="cartao">
-            <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg></span>
-            <h3>Leva &amp; Traz</h3>
-            <p>A gente busca e leva seu pet em casa.</p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
-            <a class="cartao__link" href="#agendar" data-leva="Sim">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="cartao">
             <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg></span>
             <h3>Ensaio fotográfico pós-banho</h3>
             <p>Fotos de estúdio no Lulu Pet Space, com fundo, luz e acessórios.</p>
-            <p class="cartao__preco">Valores pelo WhatsApp</p>
             <a class="cartao__link" href="#agendar" data-servico="Ensaio pós-banho">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
+        </ul>
+        <ul class="avisos">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg><span>Todos os serviços são agendados com antecedência pelo WhatsApp: <a href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Lulu%20Pet%20%F0%9F%90%BE" target="_blank" rel="noopener noreferrer">(11) 97053-5405</a>.</span></li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-women"/></svg><span>Cães de porte grande: pedimos o acompanhamento de uma pessoa maior de idade, responsável pelo pet.</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- 6. COMO FUNCIONA -->
-    <section class="secao secao--lilas" id="como-funciona">
+    <!-- 6. ANTES E DEPOIS -->
+    <section class="secao secao--lilas" id="antes-e-depois">
+      <div class="container">
+        <header class="cabecalho">
+          <p class="sobretitulo">Antes e depois</p>
+          <h2>O capricho aparece no resultado</h2>
+          <p>Veja a diferença que um banho e tosa caprichado faz.</p>
+        </header>
+
+        <div class="ad" data-ad>
+          <picture>
+            <source type="image/webp" srcset="img/ad-depois-800.webp 800w, img/ad-depois-1600.webp 1566w" sizes="(min-width: 1000px) 940px, 100vw">
+            <img src="img/ad-depois-800.jpg" srcset="img/ad-depois-800.jpg 800w, img/ad-depois-1600.jpg 1566w" sizes="(min-width: 1000px) 940px, 100vw"
+                 width="1566" height="757" loading="lazy" decoding="async" draggable="false"
+                 alt="Depois: o mesmo shih tzu com a tosa pronta, pelo curto e bem aparado">
+          </picture>
+          <div class="ad__cima">
+            <picture>
+              <source type="image/webp" srcset="img/ad-antes-800.webp 800w, img/ad-antes-1600.webp 1566w" sizes="(min-width: 1000px) 940px, 100vw">
+              <img src="img/ad-antes-800.jpg" srcset="img/ad-antes-800.jpg 800w, img/ad-antes-1600.jpg 1566w" sizes="(min-width: 1000px) 940px, 100vw"
+                   width="1566" height="757" loading="lazy" decoding="async" draggable="false"
+                   alt="Antes: shih tzu com o pelo comprido e desalinhado, antes do banho e tosa">
+            </picture>
+          </div>
+          <span class="ad__etq ad__etq--antes" aria-hidden="true">Antes</span>
+          <span class="ad__etq ad__etq--depois" aria-hidden="true">Depois</span>
+          <div class="ad__barra" role="slider" tabindex="0" aria-label="Comparar antes e depois" aria-orientation="horizontal"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Metade antes, metade depois">
+            <span class="ad__alca"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg></span>
+          </div>
+        </div>
+        <p class="ad__dica"><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg>Arraste a barra para comparar</p>
+
+        <div class="ad2">
+          <h3>Mais uma transformação</h3>
+          <div class="ad2__par">
+            <button type="button" class="ad2__item" data-full="img/ad2-antes" data-w="857" data-h="744" data-legenda="Antes do banho e tosa">
+              <picture><source type="image/webp" srcset="img/ad2-antes.webp"><img src="img/ad2-antes.jpg" width="857" height="744" loading="lazy" decoding="async" alt="Antes: shih tzu com o pelo comprido e embaraçado. Toque para ampliar"></picture>
+            </button>
+            <button type="button" class="ad2__item" data-full="img/ad2-depois" data-w="857" data-h="744" data-legenda="Depois do banho e tosa">
+              <picture><source type="image/webp" srcset="img/ad2-depois.webp"><img src="img/ad2-depois.jpg" width="857" height="744" loading="lazy" decoding="async" alt="Depois: o mesmo shih tzu tosado, com o pelo curto e alinhado. Toque para ampliar"></picture>
+            </button>
+          </div>
+          <p class="galeria__dica">Toque numa foto para ampliar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COMO FUNCIONA -->
+    <section class="secao" id="como-funciona">
       <div class="container como">
         <div class="como__foto">
           <picture>
@@ -285,7 +450,7 @@
           <!-- CONFIRMAR com a cliente: a sessão de fotos é para todo banho? -->
           <ol class="passos">
             <li><span class="passos__n" aria-hidden="true">1</span><div><h3>Você agenda</h3><p>Pelo formulário aqui do site ou direto pelo WhatsApp.</p></div></li>
-            <li><span class="passos__n" aria-hidden="true">2</span><div><h3>A gente busca seu pet</h3><p>Se precisar, é só pedir o leva &amp; traz.</p></div></li>
+            <li><span class="passos__n" aria-hidden="true">2</span><div><h3>A gente busca seu pet</h3><p>Se precisar, é só pedir o táxi dog (leva e traz).</p></div></li>
             <li><span class="passos__n" aria-hidden="true">3</span><div><h3>Banho e tosa com carinho</h3><p>Banho comum ou de ozônio, e a tosa do jeitinho que você pedir.</p></div></li>
             <li><span class="passos__n" aria-hidden="true">4</span><div><h3>Sessão de fotos e volta para casa</h3><p>Fotos no estúdio e seu pet volta lindo e cheiroso.</p></div></li>
           </ol>
@@ -294,15 +459,50 @@
       </div>
     </section>
 
-    <!-- 7. ESTÚDIO -->
+    <!-- 8. QUEM CUIDA DO SEU PET -->
+    <section class="secao secao--creme" id="quem-somos">
+      <div class="container quem">
+        <div class="quem__foto">
+          <picture>
+            <source type="image/webp" srcset="img/lucia-560.webp 560w, img/lucia.webp 900w" sizes="(min-width: 900px) 420px, 92vw">
+            <img src="img/lucia-560.jpg" srcset="img/lucia-560.jpg 560w, img/lucia.jpg 900w" sizes="(min-width: 900px) 420px, 92vw"
+                 width="900" height="1200" loading="lazy" decoding="async"
+                 alt="Lúcia, a tia Lu, sorrindo ao lado de um pastor belga no salão da Lulu Pet">
+          </picture>
+          <p class="quem__nome"><strong>Lúcia</strong>, a tia Lu</p>
+        </div>
+        <div class="quem__texto">
+          <p class="sobretitulo">Quem cuida do seu pet</p>
+          <h2>A tia Lu e o carinho por trás de cada banho</h2>
+          <p>A Lúcia, que os clientes chamam de tia Lu, é a dona da Lulu Pet. Ela se especializou para cuidar de cada pet com técnica, segurança e muito carinho.</p>
+          <h3 class="quem__sub">Formação da Lúcia</h3>
+          <ul class="formacao">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-scissors"/></svg>Especialização em tosa na tesoura</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>Tosa bebê comercial</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-brush"/></svg>Tosa na máquina</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Trimming de Spitz e Golden</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg>Cardigan em pelagem curta</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Curso de dermatologia para banho e tosa</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg>Especialização em banho de filhotes e idosos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg>Auxiliar de veterinária</li>
+          </ul>
+          <p class="premio premio--bloco">
+            <svg class="ico" aria-hidden="true"><use href="#i-award"/></svg>
+            <span>Premiada como melhor banho e tosa e melhor táxi dog de Franco da Rocha (2021 e 2025)</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. ESTÚDIO E GALERIA -->
     <section class="secao secao--agua" id="estudio">
       <div class="container">
         <header class="cabecalho">
           <p class="sobretitulo">Lulu Pet Space · o estúdio</p>
           <h2>Depois do banho, seu pet vira a estrela</h2>
-          <p>Depois do banho, seu pet vira a estrela do nosso estúdio fotográfico: fundo, luz e acessórios para fotos lindas.</p>
+          <p>Seu pet posa no nosso estúdio fotográfico, com fundo, luz e acessórios para fotos lindas. Veja alguns pets que já passaram por aqui.</p>
         </header>
-        <ul class="galeria" aria-label="Fotos do estúdio e dos ensaios temáticos">
+        <ul class="galeria" aria-label="Fotos do estúdio, dos ensaios temáticos e de pets atendidos">
           <li><button type="button" class="galeria__item" data-full="img/estudio-pos-banho" data-w="577" data-h="1024" data-legenda="Sessão de pós-banho no Lulu Pet Space">
             <picture><source type="image/webp" srcset="img/estudio-pos-banho.webp"><img src="img/estudio-pos-banho.jpg" width="577" height="1024" loading="lazy" decoding="async" alt="Cachorrinho caramelo de gravata no estúdio Lulu Pet Space"></picture>
             <span class="galeria__tag">Pós-banho</span></button></li>
@@ -318,12 +518,24 @@
           <li><button type="button" class="galeria__item" data-full="img/carnaval-amora" data-w="1178" data-h="1601" data-legenda="Amora no ensaio de Carnaval">
             <picture><source type="image/webp" srcset="img/carnaval-amora-480.webp"><img src="img/carnaval-amora-480.jpg" width="480" height="652" loading="lazy" decoding="async" alt="Amora, uma chow chow preta, com gola colorida no cenário de Carnaval"></picture>
             <span class="galeria__tag">Carnaval</span></button></li>
+          <li><button type="button" class="galeria__item" data-full="img/pet-tosa-bebe" data-w="900" data-h="1600" data-legenda="Tosa bebê">
+            <picture><source type="image/webp" srcset="img/pet-tosa-bebe-480.webp"><img src="img/pet-tosa-bebe-480.jpg" width="480" height="853" loading="lazy" decoding="async" alt="Shih tzu branco com tosa bebê, sentado na mesa de tosa"></picture>
+            <span class="galeria__tag">Tosa bebê</span></button></li>
+          <li><button type="button" class="galeria__item" data-full="img/pet-golden" data-w="900" data-h="1600" data-legenda="Golden depois do banho">
+            <picture><source type="image/webp" srcset="img/pet-golden-480.webp"><img src="img/pet-golden-480.jpg" width="480" height="853" loading="lazy" decoding="async" alt="Golden retriever feliz, de bandana verde, depois do banho"></picture>
+            <span class="galeria__tag">Pós-banho</span></button></li>
+          <li><button type="button" class="galeria__item" data-full="img/pet-bandana-lilas" data-w="900" data-h="1600" data-legenda="Cheiroso e de bandana depois do banho">
+            <picture><source type="image/webp" srcset="img/pet-bandana-lilas-480.webp"><img src="img/pet-bandana-lilas-480.jpg" width="480" height="853" loading="lazy" decoding="async" alt="Cachorro de pelo dourado com bandana xadrez lilás, depois do banho"></picture>
+            <span class="galeria__tag">Pós-banho</span></button></li>
+          <li><button type="button" class="galeria__item" data-full="img/pet-acabamento" data-w="1200" data-h="900" data-legenda="Acabamento da tosa">
+            <picture><source type="image/webp" srcset="img/pet-acabamento-480.webp"><img src="img/pet-acabamento-480.jpg" width="480" height="640" loading="lazy" decoding="async" alt="Detalhe do acabamento da tosa de um shih tzu, com o pelo aparado e uniforme"></picture>
+            <span class="galeria__tag">Acabamento</span></button></li>
         </ul>
         <p class="galeria__dica">Toque numa foto para ampliar</p>
       </div>
     </section>
 
-    <!-- 8. DEPOIMENTOS -->
+    <!-- 10. DEPOIMENTOS -->
     <section class="secao" id="depoimentos">
       <div class="container">
         <header class="cabecalho">
@@ -331,6 +543,7 @@
           <h2>Quem traz, volta. E indica.</h2>
           <p class="nota"><span class="nota__num">4,9</span><span class="nota__estrelas" aria-hidden="true">★★★★★</span><span>no Google, com 48 avaliações</span></p>
         </header>
+        <!-- Os depoimentos são transcritos como os clientes escreveram no Google -->
         <ul class="depo">
           <li>
             <figure>
@@ -361,20 +574,95 @@
       </div>
     </section>
 
-    <!-- 9. CURSOS -->
-    <section class="cursos" aria-labelledby="cursos-titulo">
-      <div class="container cursos__in">
-        <div>
-          <h2 id="cursos-titulo">Cursos de banho e tosa</h2>
-          <p>Quer aprender a profissão? A Lulu Pet também oferece cursos de banho e tosa.</p>
+    <!-- 11. ESCOLINHA DE BANHO E TOSA -->
+    <section class="secao escolinha" id="escolinha">
+      <div class="container">
+        <div class="escola__topo">
+          <div class="escola__quadro">
+            <p class="escola__mini"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg>Curso da Lulu Pet</p>
+            <h2>Escolinha de Banho e Tosa</h2>
+            <p class="escola__chamada">Aprenda, pratique e construa sua carreira!</p>
+            <p>Transforme sua paixão por animais em uma profissão de sucesso. Com a experiência da Lulu Pet, você aprende com quem ama e entende de pets.</p>
+            <a class="btn btn--amarelo btn--grande" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20saber%20da%20Escolinha%20de%20Banho%20e%20Tosa." target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Quero saber da escolinha
+            </a>
+          </div>
+          <div class="escola__oque">
+            <h3>O que é a Escolinha de Banho e Tosa?</h3>
+            <p>É um curso completo, prático e teórico, criado para quem deseja aprender a profissão de banho e tosa, com qualidade, segurança e todo o suporte de uma equipe experiente.</p>
+            <ul class="escola__dados" aria-label="Dados do curso">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg><span><strong>3 meses</strong> de duração</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><strong>3 dias por semana</strong>, das 9h às 12h</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span><strong>Apostila</strong> inclusa</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg><span><strong>Certificado</strong> de conclusão</span></li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-bottle"/></svg><span><strong>Material</strong> por conta da Lulu Pet</span></li>
+            </ul>
+          </div>
         </div>
-        <a class="btn btn--roxo" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Quero%20saber%20dos%20cursos%20de%20banho%20e%20tosa." target="_blank" rel="noopener noreferrer">
-          <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Saber dos cursos
-        </a>
+
+        <ul class="escola__cartoes">
+          <li class="escola__cartao">
+            <h3><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>Aqui você aprende</h3>
+            <ul class="lista-check">
+              <li>Cuidados e bem-estar animal</li>
+              <li>Técnicas de banho e secagem</li>
+              <li>Higiene e estética animal</li>
+              <li>Tosas e acabamentos</li>
+              <li>Manejo seguro e sem estresse</li>
+              <li>Uso correto de equipamentos e produtos</li>
+            </ul>
+            <p class="escola__frase">Aprenda na prática, com acompanhamento profissional!</p>
+          </li>
+          <li class="escola__cartao">
+            <h3><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span>Conteúdo do curso</h3>
+            <ul class="lista-ico">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Comportamento e manejo dos pets</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg>Técnicas de banho e secagem</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-scissors"/></svg>Tosa das principais raças</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-brush"/></svg>Cuidados com cada tipo de pelagem</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-bottle"/></svg>Uso de produtos de qualidade (Ecodog)</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Prevenção de acidentes e primeiros socorros</li>
+            </ul>
+          </li>
+          <li class="escola__cartao">
+            <h3><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span>Diferenciais da nossa escolinha</h3>
+            <ul class="lista-check">
+              <li>Professora experiente e apaixonada pelo que faz</li>
+              <li>Aulas práticas e dinâmicas</li>
+              <li>Turma reduzida para melhor aprendizado</li>
+              <li>Suporte contínuo após o curso</li>
+            </ul>
+            <p class="escola__frase">Invista no seu futuro e faça o que você ama!</p>
+          </li>
+          <li class="escola__cartao">
+            <h3><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-women"/></svg></span>Para quem é o curso?</h3>
+            <ul class="lista-ico lista-ico--pata">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Para quem deseja trabalhar com animais</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Para quem quer abrir seu próprio negócio</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Para quem já atua na área e deseja se aperfeiçoar</li>
+            </ul>
+            <p class="escola__frase">Sua carreira começa aqui!</p>
+          </li>
+        </ul>
+
+        <!-- FOTOS DAS AULAS: espaço reservado. Só incluir quando a cliente mandar as fotos COM autorização de uso de imagem dos alunos.
+        <ul class="escola__fotos" aria-label="Fotos das aulas da escolinha">
+          <li><picture><source type="image/webp" srcset="img/escolinha-aula-1.webp"><img src="img/escolinha-aula-1.jpg" width="800" height="600" loading="lazy" decoding="async" alt="DESCREVER A FOTO"></picture></li>
+          <li><picture><source type="image/webp" srcset="img/escolinha-aula-2.webp"><img src="img/escolinha-aula-2.jpg" width="800" height="600" loading="lazy" decoding="async" alt="DESCREVER A FOTO"></picture></li>
+          <li><picture><source type="image/webp" srcset="img/escolinha-aula-3.webp"><img src="img/escolinha-aula-3.jpg" width="800" height="600" loading="lazy" decoding="async" alt="DESCREVER A FOTO"></picture></li>
+        </ul>
+        -->
+
+        <div class="escola__fim">
+          <p><strong>Conhecimento, qualidade e amor por pets, em um só lugar!</strong> A escolinha tem parceria com a Ecodog Cosméticos.</p>
+          <a class="btn btn--roxo" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20saber%20da%20Escolinha%20de%20Banho%20e%20Tosa." target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Quero saber da escolinha
+          </a>
+        </div>
       </div>
     </section>
 
-    <!-- 10. AGENDAMENTO -->
+    <!-- 12. AGENDAMENTO -->
     <section class="secao" id="agendar">
       <div class="container">
         <header class="cabecalho">
@@ -411,10 +699,14 @@
               <select id="servico" name="servico" required aria-describedby="erro-servico">
                 <option value="">Escolha o serviço</option>
                 <option>Banho de ozônio</option>
+                <option>Banho de ozônio com cromoterapia</option>
+                <option>Banho terapêutico</option>
                 <option>Banho</option>
                 <option>Banho e tosa na máquina</option>
                 <option>Banho e tosa na tesoura</option>
-                <option>Estética de pelagem</option>
+                <option>Hidratação</option>
+                <option>Penteado</option>
+                <option>Trimming de Spitz e Golden</option>
                 <option>Plano mensal</option>
                 <option>Ensaio pós-banho</option>
               </select>
@@ -422,7 +714,7 @@
             </div>
 
             <fieldset class="campo" aria-describedby="erro-leva">
-              <legend>Precisa de leva e traz? <span class="obrig" aria-hidden="true">*</span></legend>
+              <legend>Precisa de leva e traz (táxi dog)? <span class="obrig" aria-hidden="true">*</span></legend>
               <div class="opcoes">
                 <label class="chip"><input type="radio" name="leva" value="Sim" required><span>Sim</span></label>
                 <label class="chip"><input type="radio" name="leva" value="Não"><span>Não</span></label>
@@ -457,7 +749,7 @@
             <p class="previa__titulo">Sua mensagem vai assim 👇</p>
             <div class="previa__tela">
               <div class="previa__topo">
-                <img src="img/logo.jpg" alt="" width="150" height="150" loading="lazy">
+                <img src="img/favicon.png" alt="" width="96" height="96" loading="lazy">
                 <div><strong>Lulu Pet Shop Banho e Tosa</strong><span>conta comercial</span></div>
               </div>
               <pre class="previa__balao" id="previa" aria-live="off"></pre>
@@ -468,7 +760,7 @@
       </div>
     </section>
 
-    <!-- 11. ONDE ESTAMOS -->
+    <!-- 13. ONDE ESTAMOS -->
     <section class="secao secao--lilas" id="contato">
       <div class="container">
         <header class="cabecalho">
@@ -498,28 +790,53 @@
     </section>
   </main>
 
-  <!-- 12. RODAPÉ -->
+  <!-- 14. RODAPÉ -->
   <footer class="rodape">
     <div class="container rodape__in">
       <div class="rodape__marca">
-        <img src="img/logo.jpg" alt="" width="150" height="150" loading="lazy">
-        <div><strong>Lulu Pet</strong><span>A estrela aqui é seu pet ⭐</span></div>
+        <picture>
+          <source type="image/webp" srcset="img/logo.webp">
+          <img src="img/logo.png" alt="Lulu Pet" width="400" height="193" loading="lazy">
+        </picture>
+        <p>A estrela aqui é seu pet ⭐<br><small>Banho e Tosa · Estética Animal</small></p>
       </div>
-      <address>Av. Giuliano Cecchettini, 426 - Vila Bela<br>Franco da Rocha - SP, 07847-000</address>
-      <ul class="rodape__links">
-        <li><a href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Lulu%20Pet%20%F0%9F%90%BE" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>(11) 97053-5405</a></li>
-        <li><a href="https://www.instagram.com/lulu__pet/" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg>@lulu__pet</a></li>
-      </ul>
+      <nav class="rodape__nav" aria-label="Mapa do site">
+        <a href="#ozonio">Banho de Ozônio</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#antes-e-depois">Antes e depois</a>
+        <a href="#quem-somos">Quem somos</a>
+        <a href="#estudio">Estúdio</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#escolinha">Escolinha</a>
+        <a href="#agendar">Agendar</a>
+      </nav>
+      <div class="rodape__contato">
+        <address>Av. Giuliano Cecchettini, 426 - Vila Bela<br>Franco da Rocha - SP, 07847-000</address>
+        <ul class="rodape__links">
+          <li><a href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Lulu%20Pet%20%F0%9F%90%BE" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>(11) 97053-5405</a></li>
+          <li><a href="https://www.instagram.com/lulu__pet/" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg>@lulu__pet</a></li>
+        </ul>
+      </div>
     </div>
-    <p class="rodape__fim">Site por Lyle</p>
+    <p class="rodape__fim">Site desenvolvido por Lyle</p>
   </footer>
 
-  <!-- 13. BOTÃO FLUTUANTE -->
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
   <a class="flutuante" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Lulu%20Pet%20%F0%9F%90%BE" target="_blank" rel="noopener noreferrer" aria-label="Falar com a Lulu Pet no WhatsApp">
     <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>
   </a>
 
-  <!-- Lightbox da galeria -->
+  <!-- SELETOR DE PRÉVIA (para a cliente ver as três versões). Remover quando a versão for aprovada. -->
+  <div class="previa-tema" id="previa-tema">
+    <button type="button" class="previa-tema__abrir" aria-expanded="false" aria-controls="previa-tema-opcoes">Prévia</button>
+    <div class="previa-tema__opcoes" id="previa-tema-opcoes" hidden>
+      <button type="button" data-previa="normal">Normal</button>
+      <button type="button" data-previa="natal">Natal</button>
+      <button type="button" data-previa="ano-novo">Ano Novo</button>
+    </div>
+  </div>
+
+  <!-- Lightbox das fotos -->
   <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
     <button type="button" class="lightbox__fechar" aria-label="Fechar foto">×</button>
     <figure>
