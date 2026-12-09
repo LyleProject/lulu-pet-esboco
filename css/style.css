@@ -538,7 +538,7 @@ html[data-tema="ano-novo"] .so-ano-novo.faixa-tema, html[data-tema="ano-novo"] s
 .marca { position: relative; }
 .marca picture { display: block; }
 .marca img { width: auto; height: 48px; border-radius: 0; box-shadow: none; }
-.gorro { position: absolute; left: 8px; top: -7px; width: 23px; height: auto; transform: rotate(-7deg); pointer-events: none; }
+.gorro { position: absolute; left: 12px; top: -6px; width: 17px; height: auto; transform: rotate(-10deg); pointer-events: none; }
 
 /* Prêmios */
 .hero__selos { display: grid; gap: 10px; justify-items: start; margin-top: 20px; }
@@ -769,7 +769,7 @@ html[data-tema="ano-novo"] .hero {
 }
 @media (min-width: 900px) {
   .marca img { height: 56px; }
-  .gorro { width: 26px; left: 10px; top: -8px; }
+  .gorro { width: 20px; left: 14px; top: -7px; }
   .hero__selos { margin-top: 24px; }
   html[data-tema="natal"] .hero, html[data-tema="ano-novo"] .hero { padding-top: 52px; }
   .sazonal { padding: 64px 0; }
