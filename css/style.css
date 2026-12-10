@@ -200,6 +200,7 @@ h1 .estrela { display: inline-block; font-size: .8em; animation: piscar 3.2s eas
 }
 
 .faq__titulo { color: var(--branco); margin-bottom: 12px; }
+.faq__titulo--sub { margin-top: 24px; }
 .faq details { background: rgba(255, 255, 255, .1); border-radius: 16px; margin-bottom: 10px; }
 .faq summary {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;

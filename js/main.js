@@ -278,4 +278,15 @@
     document.addEventListener('click', function (e) { if (!pt.contains(e.target)) ptMostrar(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ptMostrar(false); });
   }
+
+  /* ---------- Links que levam a uma dúvida e já abrem a resposta ---------- */
+  function abrirDuvida(id) {
+    var alvo = document.getElementById(id);
+    if (alvo && alvo.tagName === 'DETAILS') alvo.open = true;
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('[data-abre]');
+    if (link) abrirDuvida(link.dataset.abre);
+  });
+  if (window.location.hash === '#cromoterapia') abrirDuvida('duvida-cromoterapia');
 })();

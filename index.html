@@ -32,7 +32,7 @@
   <link rel="preload" as="image" href="img/hero-salao.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <!-- Escolhe a versão (normal, Natal ou Ano Novo) antes de desenhar a página -->
   <script src="js/tema.js"></script>
 
@@ -293,6 +293,19 @@
               <summary>Para quais pets é indicado?</summary>
               <p>Fale com a gente pelo WhatsApp que a gente explica para o seu pet.</p>
             </details>
+            <h3 class="faq__titulo faq__titulo--sub" id="cromoterapia">Dúvidas sobre a cromoterapia</h3>
+            <details id="duvida-cromoterapia">
+              <summary>O que é a cromoterapia?</summary>
+              <p>A cromoterapia é uma prática complementar de bem-estar que usa luzes de cores diferentes para ajudar a acalmar, relaxar ou estimular os pets. Ela é muito comum nos banhos de pet shops.</p>
+            </details>
+            <details>
+              <summary>Como ela é feita na Lulu Pet?</summary>
+              <p>Aqui, a cromoterapia acontece junto com o banho de ozônio: o ambiente do banho recebe luzes coloridas enquanto o seu pet é cuidado.</p>
+            </details>
+            <details>
+              <summary>A cromoterapia substitui tratamento veterinário?</summary>
+              <p>Não. Ela é uma prática complementar de bem-estar e não substitui o acompanhamento do veterinário.</p>
+            </details>
           </div>
         </div>
       </div>
@@ -318,7 +331,7 @@
             <span class="cartao__selo cartao__selo--novo">Novo</span>
             <span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg></span>
             <h3>Banho de ozônio com cromoterapia</h3>
-            <p>O banho de ozônio com luzes coloridas no ambiente.</p>
+            <p>O banho de ozônio com luzes coloridas no ambiente. <a href="#cromoterapia" data-abre="duvida-cromoterapia">Saiba o que é</a></p>
             <a class="cartao__link" href="#agendar" data-servico="Banho de ozônio com cromoterapia">Agendar este serviço <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="cartao">
@@ -842,6 +855,6 @@
     </figure>
   </dialog>
 
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=4" defer></script>
 </body>
 </html>
