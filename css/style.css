@@ -794,3 +794,83 @@ html[data-tema="ano-novo"] .hero {
   .neve span:nth-child(3n) { --y: 70%; }
   .brilhos span { opacity: .8; }
 }
+
+/* ===== Destaque da Escolinha ===== */
+/* Cartão no topo */
+.hero-escola {
+  position: relative; overflow: hidden; display: grid; gap: 4px; justify-items: start; margin-top: 16px; padding: 14px 16px 16px;
+  border-radius: var(--raio); background: radial-gradient(circle at 100% 0, rgba(105, 186, 190, .32), transparent 46%), var(--roxo-escuro);
+  color: var(--branco); border-left: 6px solid var(--amarelo); box-shadow: var(--sombra);
+}
+.hero-escola::after {
+  content: ""; position: absolute; right: 14px; top: 12px; width: 26px; height: 26px; background: var(--amarelo); opacity: .9;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+.hero-escola__selo { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 8px; border-radius: 999px; background: var(--amarelo); color: var(--texto); font-weight: 800; font-size: .78rem; letter-spacing: .03em; text-transform: uppercase; }
+.hero-escola__selo .ico { width: 18px; height: 18px; }
+.hero-escola__titulo { margin-top: 4px; font: 600 1.18rem/1.2 var(--titulo); text-wrap: balance; }
+.hero-escola__apoio { font-size: .88rem; color: #EADCF3; }
+.hero-escola__btn { margin-top: 8px; min-height: 44px; padding-block: 8px; }
+
+/* Menu */
+.menu__selo { margin-left: 8px; padding: 3px 9px; border-radius: 999px; background: var(--amarelo); color: var(--texto); font: 800 .68rem/1.3 var(--corpo); letter-spacing: .05em; text-transform: uppercase; }
+.menu .menu__escola { font-weight: 800; color: var(--roxo); }
+
+/* Faixa depois da faixa de confiança */
+.faixa-escola { background: var(--amarelo); color: var(--texto); padding: 16px 0; }
+.faixa-escola__in { display: grid; gap: 12px; justify-items: start; }
+.faixa-escola p { display: flex; align-items: flex-start; gap: 10px; font: 500 1.08rem/1.3 var(--titulo); }
+.faixa-escola p .ico { width: 28px; height: 28px; margin-top: 1px; }
+.faixa-escola strong { font-weight: 600; display: block; font-size: 1.2rem; }
+.faixa-escola .btn { min-height: 44px; }
+
+/* Seção da escolinha */
+.escola__destaques { display: grid; gap: 10px; }
+.escola__destaques li { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: var(--raio); background: var(--branco); box-shadow: var(--sombra-suave); border-bottom: 4px solid var(--amarelo); }
+.escola__destaques .bolha { width: 52px; height: 52px; background: var(--roxo); color: var(--branco); }
+.escola__destaques p { font-weight: 700; line-height: 1.3; color: var(--texto-suave); }
+.escola__destaques strong { display: block; font: 600 1.35rem/1.15 var(--titulo); color: var(--roxo); }
+.escola__confianca { display: grid; gap: 10px; }
+.escola__lucia, .escola__turma { display: flex; align-items: flex-start; gap: 12px; padding: 14px 18px; border-radius: var(--raio-p); font-weight: 700; line-height: 1.4; }
+.escola__lucia { background: var(--roxo); color: var(--branco); }
+.escola__lucia .ico { width: 26px; height: 26px; color: var(--amarelo); }
+.escola__turma { background: var(--agua-claro); color: #10393B; }
+.escola__turma .ico { width: 26px; height: 26px; }
+
+@media (max-width: 599px) {
+  /* Aperta os espaços do topo para o cartão da escolinha caber na primeira tela do celular */
+  .hero { padding-top: calc(var(--topo) + 14px); padding-bottom: 36px; }
+  html[data-tema="natal"] .hero, html[data-tema="ano-novo"] .hero { padding-top: 14px; }
+  .hero .etiqueta { margin-bottom: 8px; padding: 6px 14px; font-size: .84rem; }
+  .hero h1 { font-size: clamp(2rem, 8.6vw, 2.5rem); }
+  .hero__sub { margin-top: 8px; font-size: 1rem; line-height: 1.45; }
+  .hero__botoes { gap: 8px; margin-top: 14px; }
+  .hero__botoes .btn--grande { min-height: 48px; }
+  .hero-escola { margin-top: 12px; }
+  .hero-escola__btn { width: 100%; }
+  .faixa-tema { padding: 7px 0; font-size: .92rem; }
+  .faixa-tema__in { gap: 6px 12px; }
+  .faixa-tema__btn { min-height: 32px; }
+}
+@media (min-width: 600px) {
+  .hero-escola { max-width: 540px; padding: 18px 22px 20px; }
+  .hero-escola__titulo { font-size: 1.35rem; }
+  .faixa-escola__in { grid-template-columns: 1fr auto; align-items: center; justify-items: stretch; gap: 24px; }
+  .faixa-escola strong { display: inline; font-size: inherit; }
+  .faixa-escola p { align-items: center; font-size: 1.2rem; }
+  .escola__destaques { grid-template-columns: repeat(3, 1fr); }
+  .escola__destaques li { flex-direction: column; align-items: flex-start; }
+}
+@media (min-width: 900px) {
+  .escola__topo { grid-template-areas: "quadro oque" "dest dest" "conf conf"; }
+  .escola__quadro { grid-area: quadro; }
+  .escola__oque { grid-area: oque; }
+  .escola__destaques { grid-area: dest; gap: 20px; }
+  .escola__confianca { grid-area: conf; grid-template-columns: 1.6fr 1fr; gap: 20px; }
+  .escola__lucia, .escola__turma { align-items: center; }
+}
+@media (min-width: 1180px) {
+  .menu .menu__escola { order: 1; }
+  .menu .menu__contato { order: 2; }
+  .menu__selo { margin-left: 6px; }
+}

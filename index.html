@@ -32,7 +32,7 @@
   <link rel="preload" as="image" href="img/hero-salao.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <!-- Escolhe a versão (normal, Natal ou Ano Novo) antes de desenhar a página -->
   <script src="js/tema.js"></script>
 
@@ -118,14 +118,14 @@
         </svg>
       </a>
       <nav class="menu" id="menu" aria-label="Menu principal">
+        <a class="menu__escola" href="#escolinha">Escolinha <span class="menu__selo">Curso</span></a>
         <a href="#ozonio">Banho de Ozônio</a>
         <a href="#servicos">Serviços</a>
         <a href="#antes-e-depois">Antes e depois</a>
         <a href="#quem-somos">Quem somos</a>
         <a href="#estudio">Estúdio</a>
         <a href="#depoimentos">Depoimentos</a>
-        <a href="#escolinha">Escolinha</a>
-        <a href="#contato">Contato</a>
+        <a class="menu__contato" href="#contato">Contato</a>
       </nav>
       <a class="btn btn--amarelo btn--topo" href="#agendar">Agendar</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
@@ -167,6 +167,12 @@
             </a>
             <a class="btn btn--contorno btn--grande" href="#ozonio">Conhecer o banho de ozônio</a>
           </div>
+          <div class="hero-escola">
+            <p class="hero-escola__selo"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg>Escolinha de Banho e Tosa</p>
+            <p class="hero-escola__titulo">Aprenda a profissão com quem é premiada</p>
+            <p class="hero-escola__apoio">Curso prático e teórico · 3 meses · certificado</p>
+            <a class="btn btn--amarelo hero-escola__btn" href="#escolinha">Conhecer a escolinha <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
           <div class="hero__selos">
             <a class="selo" href="#depoimentos">
               <span class="selo__estrelas" aria-hidden="true">★★★★★</span>
@@ -204,6 +210,14 @@
         </ul>
       </div>
     </section>
+
+    <!-- Chamada da Escolinha -->
+    <aside class="faixa-escola" aria-label="Escolinha de Banho e Tosa">
+      <div class="container faixa-escola__in">
+        <p><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg><span><strong>Quer trabalhar com pets?</strong> Conheça a Escolinha de Banho e Tosa da Lulu Pet</span></p>
+        <a class="btn btn--roxo" href="#escolinha">Saber mais</a>
+      </div>
+    </aside>
 
     <!-- Natal: destaque do ensaio de Natal -->
     <!-- CONFIRMAR com a cliente: o ensaio de Natal no estúdio (como funciona e se tem valor à parte) -->
@@ -593,9 +607,18 @@
             <h2>Escolinha de Banho e Tosa</h2>
             <p class="escola__chamada">Aprenda, pratique e construa sua carreira!</p>
             <p>Transforme sua paixão por animais em uma profissão de sucesso. Com a experiência da Lulu Pet, você aprende com quem ama e entende de pets.</p>
-            <a class="btn btn--amarelo btn--grande" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20saber%20da%20Escolinha%20de%20Banho%20e%20Tosa." target="_blank" rel="noopener noreferrer">
+            <a class="btn btn--amarelo btn--grande" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20saber%20da%20Escolinha%20de%20Banho%20e%20Tosa.%20Quando%20come%C3%A7a%20a%20pr%C3%B3xima%20turma%3F" target="_blank" rel="noopener noreferrer">
               <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Quero saber da escolinha
             </a>
+          </div>
+          <ul class="escola__destaques" aria-label="Destaques do curso">
+            <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg></span><p><strong>3 meses</strong> de curso</p></li>
+            <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><p><strong>3 manhãs</strong> por semana (9h às 12h)</p></li>
+            <li><span class="bolha"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg></span><p><strong>Certificado + apostila + material</strong> inclusos</p></li>
+          </ul>
+          <div class="escola__confianca">
+            <p class="escola__lucia"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg><span>Aprenda com a Lúcia, especialista em tosa e premiada como melhor banho e tosa de Franco da Rocha.</span></p>
+            <p class="escola__turma"><svg class="ico" aria-hidden="true"><use href="#i-women"/></svg><span>Turma reduzida para melhor aprendizado</span></p>
           </div>
           <div class="escola__oque">
             <h3>O que é a Escolinha de Banho e Tosa?</h3>
@@ -665,7 +688,7 @@
 
         <div class="escola__fim">
           <p><strong>Conhecimento, qualidade e amor por pets, em um só lugar!</strong> A escolinha tem parceria com a Ecodog Cosméticos.</p>
-          <a class="btn btn--roxo" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20saber%20da%20Escolinha%20de%20Banho%20e%20Tosa." target="_blank" rel="noopener noreferrer">
+          <a class="btn btn--roxo" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vi%20no%20site%20e%20quero%20saber%20da%20Escolinha%20de%20Banho%20e%20Tosa.%20Quando%20come%C3%A7a%20a%20pr%C3%B3xima%20turma%3F" target="_blank" rel="noopener noreferrer">
             <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Quero saber da escolinha
           </a>
         </div>
