@@ -1,4 +1,4 @@
-/* Lulu Pet - esboço. Nada aqui salva ou envia dados: o formulário só monta a mensagem do WhatsApp. */
+/* Lulu Pet. Nada aqui salva ou envia dados: o formulário só monta a mensagem do WhatsApp. */
 (function () {
   'use strict';
 
@@ -277,6 +277,20 @@
     });
     document.addEventListener('click', function (e) { if (!pt.contains(e.target)) ptMostrar(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ptMostrar(false); });
+  }
+
+  /* ---------- Mapa do Google: só carrega quando a pessoa pede (sem cookies do Google antes disso) ---------- */
+  var mapa = document.getElementById('mapa');
+  var mapaBtn = document.getElementById('mapa-abrir');
+  if (mapa && mapaBtn) {
+    mapaBtn.addEventListener('click', function () {
+      var fr = document.createElement('iframe');
+      fr.title = 'Mapa: Lulu Pet em Franco da Rocha';
+      fr.referrerPolicy = 'no-referrer-when-downgrade';
+      fr.src = mapa.dataset.src;
+      mapa.innerHTML = '';
+      mapa.appendChild(fr);
+    });
   }
 
   /* ---------- Links que levam a uma dúvida e já abrem a resposta ---------- */

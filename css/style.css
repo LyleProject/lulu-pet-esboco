@@ -1,4 +1,4 @@
-/* Lulu Pet - esboço. Mobile-first. */
+/* Lulu Pet. Mobile-first. */
 :root {
   --roxo: #4B367D;
   --roxo-escuro: #3A2A66;
@@ -343,6 +343,11 @@ h1 .estrela { display: inline-block; font-size: .8em; animation: piscar 3.2s eas
 .info__menor { font-size: .85rem; color: var(--texto-suave); margin-top: 4px; }
 .onde__mapa { border-radius: var(--raio); overflow: hidden; box-shadow: var(--sombra); background: var(--lilas-borda); min-height: 320px; }
 .onde__mapa iframe { display: block; width: 100%; height: 100%; min-height: 320px; border: 0; }
+.onde__mapa { display: grid; }
+.mapa__capa { display: grid; place-items: center; align-content: center; gap: 12px; padding: 28px 20px; text-align: center; background: var(--lilas-claro); color: var(--texto); }
+.mapa__pin { width: 40px; height: 40px; color: var(--roxo); }
+.mapa__capa p { font-weight: 700; }
+.mapa__capa small { max-width: 30ch; font-size: .8rem; color: var(--texto-suave); }
 
 /* 12. Rodapé */
 .rodape { background: var(--roxo); color: var(--branco); padding: 40px 0 96px; }
@@ -353,6 +358,21 @@ h1 .estrela { display: inline-block; font-size: .8em; animation: piscar 3.2s eas
 .rodape__marca span { font-size: .95rem; color: #EADCF3; }
 .rodape a { color: var(--branco); display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
 .rodape__fim { text-align: center; margin-top: 28px; font-size: .8rem; color: #DCCBE8; }
+.rodape .rodape__legal { min-height: 44px; font-size: .9rem; }
+
+/* Página da Política de Privacidade */
+.legal-topo { background: var(--branco); border-bottom: 1px solid var(--lilas-borda); }
+.legal-topo__in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+.legal-topo img { width: 120px; height: auto; }
+.legal { padding: 36px 0 56px; max-width: 760px; }
+.legal h1 { font-size: clamp(1.8rem, 6vw, 2.4rem); margin-bottom: 6px; }
+.legal h2 { font-size: 1.3rem; margin: 30px 0 8px; }
+.legal p, .legal li { margin-bottom: 10px; }
+.legal ul { list-style: disc; padding-left: 22px; }
+.legal__data { color: var(--texto-suave); font-size: .9rem; margin-bottom: 20px; }
+.legal__voltar { margin-top: 32px; }
+.legal-rodape { background: var(--roxo); color: var(--branco); text-align: center; padding: 22px 0; font-size: .85rem; }
+.nowrap { white-space: nowrap; }
 
 /* 13. Botão flutuante */
 .flutuante {
@@ -874,3 +894,4 @@ html[data-tema="ano-novo"] .hero {
   .menu .menu__contato { order: 2; }
   .menu__selo { margin-left: 6px; }
 }
+.erro404__logo { width: 180px; margin: 24px auto 20px; }

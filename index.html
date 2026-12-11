@@ -5,20 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lulu Pet | Banho de Ozônio, Banho e Tosa em Franco da Rocha</title>
   <meta name="description" content="Banho de ozônio, banho e tosa com carinho em Franco da Rocha. Táxi dog (leva e traz), estúdio de fotos pós-banho e 4,9 no Google. Agende pelo WhatsApp.">
-  <!-- ESBOÇO: tirar o noindex quando o site for para o domínio definitivo -->
-  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://lulupet.com.br/">
   <meta name="theme-color" content="#4B367D">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <!-- Open Graph (prévia do link no WhatsApp). TROCAR o endereço quando o site for para o domínio definitivo. -->
+  <!-- Open Graph (prévia do link no WhatsApp) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Lulu Pet">
   <meta property="og:title" content="Lulu Pet | Banho de Ozônio, Banho e Tosa em Franco da Rocha">
   <meta property="og:description" content="Banho de ozônio, banho e tosa com carinho. Táxi dog (leva e traz), estúdio de fotos pós-banho e 4,9 no Google. Agende pelo WhatsApp.">
-  <meta property="og:url" content="https://lyleproject.github.io/lulu-pet-esboco/">
-  <meta property="og:image" content="https://lyleproject.github.io/lulu-pet-esboco/img/og.jpg">
+  <meta property="og:url" content="https://lulupet.com.br/">
+  <meta property="og:image" content="https://lulupet.com.br/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logo da Lulu Pet ao lado de um shih tzu recém-tosado">
@@ -26,13 +25,12 @@
 
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/nunito-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/fredoka-latin-600-normal.woff2" crossorigin>
   <link rel="preload" as="image" href="img/estudio-pos-banho.webp" type="image/webp" media="(max-width: 899px)" fetchpriority="high">
   <link rel="preload" as="image" href="img/hero-salao.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/fonts.css?v=1">
+  <link rel="stylesheet" href="css/style.css?v=6">
   <!-- Escolhe a versão (normal, Natal ou Ano Novo) antes de desenhar a página -->
   <script src="js/tema.js"></script>
 
@@ -43,9 +41,9 @@
     "name": "Lulu Pet",
     "alternateName": "Lulu Pet Shop Banho e Tosa",
     "description": "Banho de ozônio, banho e tosa em Franco da Rocha, com táxi dog (leva e traz) e estúdio de fotos pós-banho.",
-    "image": "https://lyleproject.github.io/lulu-pet-esboco/img/og.jpg",
-    "logo": "https://lyleproject.github.io/lulu-pet-esboco/img/logo.png",
-    "url": "https://lyleproject.github.io/lulu-pet-esboco/",
+    "image": "https://lulupet.com.br/img/og.jpg",
+    "logo": "https://lulupet.com.br/img/logo.png",
+    "url": "https://lulupet.com.br/",
     "telephone": "+55 11 97053-5405",
     "address": {
       "@type": "PostalAddress",
@@ -775,7 +773,7 @@
             <button class="btn btn--whats btn--grande btn--largo" type="submit">
               <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Enviar pelo WhatsApp
             </button>
-            <p class="form__nota">Seus dados não ficam guardados no site: eles vão direto para o WhatsApp da Lulu Pet.</p>
+            <p class="form__nota">Seus dados não ficam guardados no site: eles vão direto para o WhatsApp da Lulu Pet. Veja a <a href="politica-de-privacidade.html">Política de Privacidade</a>.</p>
           </form>
 
           <aside class="previa" aria-label="Prévia da mensagem">
@@ -814,9 +812,13 @@
               <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Como chegar
             </a>
           </div>
-          <div class="onde__mapa">
-            <iframe title="Mapa: Lulu Pet em Franco da Rocha" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-              src="https://www.google.com/maps?q=Lulu%20pet%20shop%20estetica%20animal%2C%20Av.%20Giuliano%20Cecchettini%2C%20426%2C%20Franco%20da%20Rocha&amp;z=16&amp;output=embed"></iframe>
+          <div class="onde__mapa" id="mapa" data-src="https://www.google.com/maps?q=Lulu%20pet%20shop%20estetica%20animal%2C%20Av.%20Giuliano%20Cecchettini%2C%20426%2C%20Franco%20da%20Rocha&amp;z=16&amp;output=embed">
+            <div class="mapa__capa">
+              <svg class="ico mapa__pin" aria-hidden="true"><use href="#i-pin"/></svg>
+              <p>Av. Giuliano Cecchettini, 426<br>Vila Bela, Franco da Rocha</p>
+              <button type="button" class="btn btn--roxo-contorno" id="mapa-abrir">Mostrar mapa</button>
+              <small>O mapa é do Google e só carrega quando você tocar no botão.</small>
+            </div>
           </div>
         </div>
       </div>
@@ -851,7 +853,7 @@
         </ul>
       </div>
     </div>
-    <p class="rodape__fim">Site desenvolvido por Lyle</p>
+    <p class="rodape__fim"><a class="rodape__legal" href="politica-de-privacidade.html">Política de Privacidade</a><br>© 2026 Lulu Pet · Site desenvolvido por Lyle</p>
   </footer>
 
   <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
@@ -859,15 +861,6 @@
     <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>
   </a>
 
-  <!-- SELETOR DE PRÉVIA (para a cliente ver as três versões). Remover quando a versão for aprovada. -->
-  <div class="previa-tema" id="previa-tema">
-    <button type="button" class="previa-tema__abrir" aria-expanded="false" aria-controls="previa-tema-opcoes">Prévia</button>
-    <div class="previa-tema__opcoes" id="previa-tema-opcoes" hidden>
-      <button type="button" data-previa="normal">Normal</button>
-      <button type="button" data-previa="natal">Natal</button>
-      <button type="button" data-previa="ano-novo">Ano Novo</button>
-    </div>
-  </div>
 
   <!-- Lightbox das fotos -->
   <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
@@ -878,6 +871,6 @@
     </figure>
   </dialog>
 
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
