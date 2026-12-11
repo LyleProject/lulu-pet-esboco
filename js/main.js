@@ -293,6 +293,15 @@
     });
   }
 
+  /* ---------- Ano do rodapé sempre atual ---------- */
+  var ano = document.getElementById('ano');
+  if (ano) {
+    try { ano.textContent = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', year: 'numeric' }).format(new Date()); }
+    catch (e) { ano.textContent = String(new Date().getFullYear()); }
+    var anoNovo = document.getElementById('ano-novo');
+    if (anoNovo) anoNovo.textContent = String(Number(ano.textContent) + 1);  // faixa de Ano Novo: sempre o ano que vem
+  }
+
   /* ---------- Links que levam a uma dúvida e já abrem a resposta ---------- */
   function abrirDuvida(id) {
     var alvo = document.getElementById(id);
