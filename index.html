@@ -30,7 +30,7 @@
   <link rel="preload" as="image" href="img/estudio-pos-banho.webp" type="image/webp" media="(max-width: 899px)" fetchpriority="high">
   <link rel="preload" as="image" href="img/hero-salao.webp" type="image/webp" media="(min-width: 900px)" fetchpriority="high">
   <link rel="stylesheet" href="css/fonts.css?v=1">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=7">
   <!-- Escolhe a versão (normal, Natal ou Ano Novo) antes de desenhar a página -->
   <script src="js/tema.js?v=2"></script>
 
@@ -216,6 +216,30 @@
         <a class="btn btn--roxo" href="#escolinha">Saber mais</a>
       </div>
     </aside>
+
+    <!-- Promoção com data para acabar: começa escondida e o js/main.js só mostra até o dia do data-fim (horário de Brasília).
+         Para uma promoção nova, troque os textos, a imagem e a data. -->
+    <section class="sazonal sazonal--promo" id="promocao" aria-labelledby="promo-titulo" data-fim="2026-12-31" hidden>
+      <div class="container sazonal__in">
+        <div class="sazonal__foto">
+          <button type="button" class="promo__item" data-full="img/promo-defenza" data-w="1066" data-h="1280" data-legenda="Promoção de dezembro: Defenza com até 10% de desconto no Pix">
+            <picture>
+              <source type="image/webp" srcset="img/promo-defenza.webp">
+              <img src="img/promo-defenza.jpg" width="1066" height="1280" loading="lazy" decoding="async" alt="Promoção do antipulgas Defenza na Lulu Pet, com até 10% de desconto no Pix">
+            </picture>
+          </button>
+        </div>
+        <div>
+          <p class="sobretitulo">Promoção de dezembro</p>
+          <h2 id="promo-titulo">Defenza com até 10% de desconto no Pix</h2>
+          <p>Proteção contra pulgas, carrapatos e até bicho-de-pé por até 37 dias, para cães de 2 kg até 40 kg.</p>
+          <a class="btn btn--roxo" href="https://wa.me/5511970535405?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20aproveitar%20a%20promo%C3%A7%C3%A3o%20do%20Defenza%20com%20desconto%20no%20Pix%20%F0%9F%90%BE" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg>Quero o Defenza com desconto
+          </a>
+          <p class="promo__miudo">Desconto de até 10% no pagamento via Pix. Promoção válida até 31 de dezembro de 2026. Consulte os tamanhos disponíveis pelo WhatsApp.</p>
+        </div>
+      </div>
+    </section>
 
     <!-- Natal: destaque do ensaio de Natal -->
     <!-- CONFIRMAR com a cliente: o ensaio de Natal no estúdio (como funciona e se tem valor à parte) -->
@@ -871,6 +895,6 @@
     </figure>
   </dialog>
 
-  <script src="js/main.js?v=6" defer></script>
+  <script src="js/main.js?v=7" defer></script>
 </body>
 </html>

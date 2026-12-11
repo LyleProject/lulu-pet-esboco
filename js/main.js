@@ -4,6 +4,27 @@
 
   var WHATSAPP = '5511970535405';
 
+  /* ---------- Promoções com data para acabar ----------
+     A seção começa com "hidden" no HTML e só aparece até o dia do data-fim (AAAA-MM-DD), no horário de Brasília. */
+  function hojeEmBrasilia() {
+    var ano, mes, dia;
+    try {
+      var partes = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date());
+      for (var i = 0; i < partes.length; i++) {
+        if (partes[i].type === 'year') ano = Number(partes[i].value);
+        if (partes[i].type === 'month') mes = Number(partes[i].value);
+        if (partes[i].type === 'day') dia = Number(partes[i].value);
+      }
+    } catch (e) { /* navegador antigo: usa o relógio do aparelho */ }
+    if (!ano || !mes || !dia) { var agora = new Date(); ano = agora.getFullYear(); mes = agora.getMonth() + 1; dia = agora.getDate(); }
+    return ano + '-' + (mes < 10 ? '0' : '') + mes + '-' + (dia < 10 ? '0' : '') + dia;
+  }
+  var hojeBR = hojeEmBrasilia();
+  document.querySelectorAll('[data-fim]').forEach(function (secao) {
+    var fim = secao.getAttribute('data-fim');
+    if (/^\d{4}-\d{2}-\d{2}$/.test(fim) && hojeBR <= fim) secao.hidden = false;
+  });
+
   /* ---------- Menu do celular ---------- */
   var menuBtn = document.querySelector('.menu-btn');
   var menu = document.getElementById('menu');
@@ -165,7 +186,7 @@
   var lbLegenda = document.getElementById('lightbox-legenda');
 
   if (lb && typeof lb.showModal === 'function') {
-    document.querySelectorAll('.galeria__item, .ad2__item').forEach(function (item) {
+    document.querySelectorAll('.galeria__item, .ad2__item, .promo__item').forEach(function (item) {
       item.addEventListener('click', function () {
         var base = item.dataset.full;
         lbWebp.srcset = base + '.webp';

@@ -895,3 +895,27 @@ html[data-tema="ano-novo"] .hero {
   .menu__selo { margin-left: 6px; }
 }
 .erro404__logo { width: 180px; margin: 24px auto 20px; }
+
+/* ===== Promoção com data para acabar (some sozinha depois do data-fim) ===== */
+.sazonal--promo { background: linear-gradient(180deg, var(--lilas-claro), var(--branco)); border-bottom: 1.5px solid var(--lilas-borda); }
+.sazonal--promo[hidden] { display: none; }
+.sazonal--promo .sazonal__foto { width: min(88%, 330px); }
+/* Os fundos inclinados das fotos não podem alargar a página no celular */
+.sazonal--promo, .secao--creme { overflow-x: clip; }
+.sazonal--promo .sazonal__foto::before { background: var(--amarelo); }
+.promo__item { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: 22px; cursor: zoom-in; }
+.promo__item picture { display: block; }
+.sazonal--promo .sazonal__foto img { aspect-ratio: auto; object-fit: contain; height: auto; transition: transform .25s ease; }
+.promo__item:hover img { transform: scale(1.015); }
+.sazonal--promo .sazonal__in > div:last-child > .promo__miudo { margin: 16px 0 0; font-size: .82rem; line-height: 1.45; color: var(--texto-suave); max-width: 38em; }
+@media (min-width: 600px) {
+  .sazonal--promo .sazonal__foto { width: 260px; }
+}
+@media (min-width: 900px) {
+  .sazonal--promo .sazonal__in { gap: 56px; }
+  .sazonal--promo .sazonal__foto { width: 340px; }
+}
+/* Telas bem estreitas (320 px): a faixa de confiança em uma coluna, para não passar da largura */
+@media (max-width: 340px) {
+  .confianca__lista { grid-template-columns: 1fr; }
+}
